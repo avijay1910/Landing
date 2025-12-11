@@ -60,3 +60,17 @@ header p {
     margin-bottom: 10px;
     color: #4A90E2;
 }
+.dark-mode {
+    background: #1e1e1e;
+    color: #f1f1f1;
+}
+
+.dark-mode header {
+    background: #333;
+}
+
+.dark-mode .card {
+    background: #2c2c2c;
+    color: #fff;
+}
+
